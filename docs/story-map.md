@@ -36,10 +36,10 @@ app works something out.
 
 - ★ put a recipe's ingredients on the list
 - add an item by hand
+- merge repeated ingredients
 
 **Later**
 
-- merge repeated ingredients
 - change the amounts
 
 ## 4. In the shop

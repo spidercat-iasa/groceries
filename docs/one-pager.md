@@ -28,6 +28,7 @@
 - The user can put a saved recipe's ingredients onto the shopping list in one tap. (The app is
   pointless without this.)
 - The user can add items to the one shared list by hand and tick them off in the shop.
+- When two of the chosen recipes need the same ingredient, it is on the list once, not twice.
 
 ## 5. What will it not do?
 
